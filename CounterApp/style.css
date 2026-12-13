@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid #000000;
+    border-radius: 10px;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+}
+
+.container h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.increment-decrement-btn {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.resetbtn {
+    padding: 10px 30px;   
+}
